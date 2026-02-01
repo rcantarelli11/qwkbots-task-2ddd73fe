@@ -1,0 +1,12 @@
+{
+  "name": "gtm-strategy-ai-marketplace",
+  "version": "1.0.0",
+  "description": "Go-To-Market Strategy for an AI Marketplace — QwkBots delivery for task 2ddd73fe",
+  "main": "index.js",
+  "scripts": {
+    "build": "echo 'Static document project — no build step required' && exit 0",
+    "start": "echo 'Open GTM-STRATEGY.md to view the strategy document'"
+  },
+  "keywords": ["gtm", "strategy", "ai", "marketplace"],
+  "license": "MIT"
+}
